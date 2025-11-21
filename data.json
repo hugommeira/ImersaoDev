@@ -1,0 +1,690 @@
+[
+  {
+    "nome": "Astralis",
+    "descricao": "Organização dinamarquesa histórica, tetracampeã de Majors e referência em profissionalismo no CS.",
+    "data_criacao": "2016",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=AST",
+    "link_oficial": "https://astralis.gg",
+    "tags": ["CS2", "Dinamarca", "Tier S"]
+  },
+  {
+    "nome": "Heroic",
+    "descricao": "Time dinamarquês conhecido por seu estilo agressivo e por ocupar o topo do ranking global entre 2020 e 2023.",
+    "data_criacao": "2016",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=HEROIC",
+    "link_oficial": "https://heroic.gg",
+    "tags": ["CS2", "Dinamarca", "Tier S"]
+  },
+  {
+    "nome": "Team Vitality",
+    "descricao": "Uma das maiores organizações francesas, campeã do Major Paris 2023.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=VIT",
+    "link_oficial": "https://vitality.gg",
+    "tags": ["CS2", "França", "Tier S"]
+  },
+  {
+    "nome": "ENCE",
+    "descricao": "Org finlandesa conhecida por sua disciplina tática e campanhas surpreendentes em Majors.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=ENCE",
+    "link_oficial": "https://ence.gg",
+    "tags": ["CS2", "Finlândia", "Tier A"]
+  },
+  {
+    "nome": "NAVI",
+    "descricao": "Uma das maiores equipes do mundo, campeã do Major PGL 2021 e casa de grandes estrelas como s1mple.",
+    "data_criacao": "2009",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=NAVI",
+    "link_oficial": "https://navi.gg",
+    "tags": ["CS2", "Ucrânia", "Tier S"]
+  },
+  {
+    "nome": "G2 Esports",
+    "descricao": "Potência europeia conhecida pelo marketing forte e lineups competitivas desde 2015.",
+    "data_criacao": "2015",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=G2",
+    "link_oficial": "https://g2esports.com",
+    "tags": ["CS2", "Europa", "Tier S"]
+  },
+  {
+    "nome": "FaZe Clan",
+    "descricao": "Lineup internacional campeã do Major de Antuérpia e vencedora do Intel Grand Slam.",
+    "data_criacao": "2016",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=FAZE",
+    "link_oficial": "https://fazeclan.com",
+    "tags": ["CS2", "Internacional", "Tier S"]
+  },
+  {
+    "nome": "Cloud9",
+    "descricao": "Org norte-americana histórica, campeã do Major ELEAGUE Boston 2018.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=C9",
+    "link_oficial": "https://cloud9.gg",
+    "tags": ["CS2", "EUA", "Tier A"]
+  },
+  {
+    "nome": "MOUZ",
+    "descricao": "Time alemão tradicional, constantemente revelando jovens talentos do cenário europeu.",
+    "data_criacao": "2002",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=MOUZ",
+    "link_oficial": "https://mouz.gg",
+    "tags": ["CS2", "Alemanha", "Tier A"]
+  },
+  {
+    "nome": "Virtus.pro",
+    "descricao": "Organização russa famosa pelos ‘Virtus Plow’ e campeã do Major Rio 2022.",
+    "data_criacao": "2003",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=VP",
+    "link_oficial": "https://virtus.pro",
+    "tags": ["CS2", "Rússia", "Tier A"]
+  },
+  {
+    "nome": "BIG",
+    "descricao": "Equipe alemã com foco tático e presença frequente em grandes torneios.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=BIG",
+    "link_oficial": "https://bigclan.gg",
+    "tags": ["CS2", "Alemanha", "Tier B"]
+  },
+  {
+    "nome": "Fnatic",
+    "descricao": "Organização lendária, tricampeã de Major e dominante nos primórdios do CS:GO.",
+    "data_criacao": "2004",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=FNC",
+    "link_oficial": "https://fnatic.com",
+    "tags": ["CS2", "Suécia", "Tier S"]
+  },
+  {
+    "nome": "NIP (Ninjas in Pyjamas)",
+    "descricao": "Time sueco histórico, conhecido por sua sequência de 87 mapas invictos em 2013.",
+    "data_criacao": "2000",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=NIP",
+    "link_oficial": "https://nip.gl",
+    "tags": ["CS2", "Suécia", "Tier A"]
+  },
+  {
+    "nome": "GamerLegion",
+    "descricao": "Equipe que surpreendeu ao chegar à final do Major Paris 2023.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=GL",
+    "link_oficial": "https://gamerlegion.gg",
+    "tags": ["CS2", "Europa", "Tier A"]
+  },
+  {
+    "nome": "Spirit",
+    "descricao": "Equipe russa forte em revelar novos talentos e com grande fase no CS2.",
+    "data_criacao": "2015",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=TS",
+    "link_oficial": "https://teamspirit.gg",
+    "tags": ["CS2", "Rússia", "Tier S"]
+  },
+  {
+    "nome": "Liquid",
+    "descricao": "Uma das maiores organizações da América do Norte, campeã do Intel Grand Slam S2.",
+    "data_criacao": "2000",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=TL",
+    "link_oficial": "https://teamliquid.com",
+    "tags": ["CS2", "EUA", "Tier A"]
+  },
+  {
+    "nome": "OG",
+    "descricao": "Org conhecida por seu sucesso em Dota 2 e presença crescente no CS, com lineups competitivas.",
+    "data_criacao": "2015",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=OG",
+    "link_oficial": "https://og.gg",
+    "tags": ["CS2", "Europa", "Tier A"]
+  },
+  {
+    "nome": "Complexity",
+    "descricao": "Tradicional organização norte-americana com foco competitivo desde os anos 2000.",
+    "data_criacao": "2003",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=COL",
+    "link_oficial": "https://complexity.gg",
+    "tags": ["CS2", "EUA", "Tier B"]
+  },
+  {
+    "nome": "Eternal Fire",
+    "descricao": "Superteam turco criado para dominar o cenário regional e europeu.",
+    "data_criacao": "2021",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=EF",
+    "link_oficial": "https://eternalfire.gg",
+    "tags": ["CS2", "Turquia", "Tier A"]
+  },
+  {
+    "nome": "The MongolZ",
+    "descricao": "Time mongol que se destacou pela ascensão meteórica e vitórias sobre gigantes do cenário.",
+    "data_criacao": "2019",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=MZ",
+    "link_oficial": "https://themongolz.com",
+    "tags": ["CS2", "Ásia", "Tier A"]
+  },
+    {
+    "nome": "Astralis",
+    "descricao": "Organização dinamarquesa tetracampeã de Majors e referência no CS competitivo.",
+    "data_criacao": "2016",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=ASTR",
+    "link_oficial": "https://astralis.gg",
+    "tags": ["CS2", "CSGO", "Dinamarca", "Tier S"]
+  },
+  {
+    "nome": "Avangar",
+    "descricao": "Time cazaque conhecido pela impressionante campanha no Major Berlin 2019.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=AVG",
+    "link_oficial": "https://www.vp.pro" ,
+    "tags": ["CSGO", "Cazaquistão"]
+  },
+  {
+    "nome": "Bad News Eagles",
+    "descricao": "Equipe dos Balcãs que ganhou destaque pela performance surpreendente em Majors.",
+    "data_criacao": "2022",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=BNE",
+    "link_oficial": "https://twitter.com/BadNewsEagles",
+    "tags": ["CS2", "Europa"]
+  },
+  {
+    "nome": "BIG",
+    "descricao": "Time alemão conhecido por sua força tática e presença constante no Tier 1 europeu.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=BIG",
+    "link_oficial": "https://bigclan.gg",
+    "tags": ["CS2", "CSGO", "Alemanha"]
+  },
+  {
+    "nome": "Bravado Gaming",
+    "descricao": "Org sul-africana que marcou presença no cenário internacional em eventos da DreamHack.",
+    "data_criacao": "2006",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=BRAVG",
+    "link_oficial": "https://bravadogaming.com",
+    "tags": ["CSGO", "África do Sul"]
+  },
+  {
+    "nome": "Clan-Mystik",
+    "descricao": "Time francês lembrado pela vitória na DH Winter 2013.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=CM",
+    "link_oficial": "https://twitter.com/ClanMystik",
+    "tags": ["CSGO", "França"]
+  },
+  {
+    "nome": "Cloud9",
+    "descricao": "Organização norte-americana campeã do Major ELEAGUE Boston 2018.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=C9",
+    "link_oficial": "https://cloud9.gg",
+    "tags": ["CS2", "CSGO", "América do Norte"]
+  },
+  {
+    "nome": "compLexity Gaming",
+    "descricao": "Uma das mais antigas orgs norte-americanas, com longa história no CS.",
+    "data_criacao": "2003",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=COL",
+    "link_oficial": "https://complexity.gg",
+    "tags": ["CS2", "CSGO", "EUA"]
+  },
+  {
+    "nome": "Copenhagen Flames",
+    "descricao": "Equipe dinamarquesa reveladora de talentos e conhecida por surpreender em Majors.",
+    "data_criacao": "2016",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=COPE",
+    "link_oficial": "https://copenhagenflames.com",
+    "tags": ["CSGO", "Dinamarca"]
+  },
+  {
+    "nome": "Copenhagen Wolves",
+    "descricao": "Organização dinamarquesa ativa no começo da era CS:GO.",
+    "data_criacao": "2012",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=CW",
+    "link_oficial": "https://twitter.com/CPHWolves",
+    "tags": ["CSGO", "Dinamarca"]
+  },
+  {
+    "nome": "Counter Logic Gaming",
+    "descricao": "Tradicional organização norte-americana, com passagem marcante no CS:GO.",
+    "data_criacao": "2010",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=CLG",
+    "link_oficial": "https://clg.gg",
+    "tags": ["CSGO", "EUA"]
+  },
+  {
+    "nome": "CR4ZY",
+    "descricao": "Equipe europeia conhecida por revelar talentos como huNter e nexa.",
+    "data_criacao": "2019",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=CR4ZY",
+    "link_oficial": "https://twitter.com/gocr4zy",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "dAT Team",
+    "descricao": "Time ucraniano que revelou jogadores importantes do cenário CIS.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=DAT",
+    "link_oficial": "https://twitter.com/datteams",
+    "tags": ["CSGO", "Ucrânia"]
+  },
+  {
+    "nome": "Team Dignitas",
+    "descricao": "Organização histórica com passagens marcantes no CS e outros esports.",
+    "data_criacao": "2003",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=DIG",
+    "link_oficial": "https://dignitas.gg",
+    "tags": ["CSGO", "EUA"]
+  },
+  {
+    "nome": "DreamEaters",
+    "descricao": "Equipe russa que surpreendeu no Major Berlim 2019.",
+    "data_criacao": "2019",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=DREA",
+    "link_oficial": "https://twitter.com/DreamEaters",
+    "tags": ["CSGO", "Rússia"]
+  },
+  {
+    "nome": "Team eBettle",
+    "descricao": "Equipe polonesa que disputou o ESL One Cologne 2015.",
+    "data_criacao": "2015",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=EBET",
+    "link_oficial": "https://twitter.com/eBettle",
+    "tags": ["CSGO", "Polônia"]
+  },
+  {
+    "nome": "ECSTATIC",
+    "descricao": "Org dinamarquesa ativa no cenário europeu de CS2.",
+    "data_criacao": "2021",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=ECST",
+    "link_oficial": "https://ecstatic.gg",
+    "tags": ["CS2", "Europa"]
+  },
+  {
+    "nome": "ENCE",
+    "descricao": "Organização finlandesa conhecida pelo famoso \"ENCE era\" no CS2 e CS:GO.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=ENCE",
+    "link_oficial": "https://ence.gg",
+    "tags": ["CS2", "CSGO", "Finlândia"]
+  },
+  {
+    "nome": "Entropiq",
+    "descricao": "Org tcheca que se destacou no cenário CIS de 2021 a 2022.",
+    "data_criacao": "2020",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=ENT",
+    "link_oficial": "https://entropiq.gg",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "Team EnVyUs",
+    "descricao": "Clássica organização norte-americana campeã do Major DH Cluj-Napoca 2015.",
+    "data_criacao": "2007",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=NV",
+    "link_oficial": "https://envy.gg",
+    "tags": ["CSGO", "EUA", "Campeã de Major"]
+  },
+  {
+    "nome": "Epsilon eSports",
+    "descricao": "Organização europeia que já revelou diversos talentos do cenário internacional.",
+    "data_criacao": "2008",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=EPS",
+    "link_oficial": "https://twitter.com/Epsilon_eSports",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "ESC Gaming",
+    "descricao": "Tradicional organização polonesa lembrada por jogadores lendários do CS 1.6.",
+    "data_criacao": "1999",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=ESC",
+    "link_oficial": "https://twitter.com/TeamESC",
+    "tags": ["CSGO", "Polônia"]
+  },
+  {
+    "nome": "Eternal Fire",
+    "descricao": "Equipe turca forte no cenário europeu e lar de estrelas como XANTARES.",
+    "data_criacao": "2021",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=ETER",
+    "link_oficial": "https://eternalfire.gg",
+    "tags": ["CS2", "CSGO", "Turquia"]
+  },
+  {
+    "nome": "Evil Geniuses",
+    "descricao": "Uma das maiores organizações norte-americanas, com presença histórica nos esports.",
+    "data_criacao": "1999",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=EVL",
+    "link_oficial": "https://evilgeniuses.gg",
+    "tags": ["CSGO", "EUA"]
+  },
+  {
+    "nome": "FaZe Clan",
+    "descricao": "Lineup internacional multicampeã, incluindo o Intel Grand Slam.",
+    "data_criacao": "2016",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=FAZE",
+    "link_oficial": "https://fazeclan.com",
+    "tags": ["CS2", "CSGO", "Internacional", "Tier S"]
+  },
+  {
+    "nome": "Flash Gaming",
+    "descricao": "Equipe chinesa que participou do Major Boston 2018.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=FLG",
+    "link_oficial": "https://twitter.com/Flash_Gaming",
+    "tags": ["CSGO", "China"]
+  },
+  {
+    "nome": "Flipsid3 Tactics",
+    "descricao": "Organização famosa por participações consistentes em Majors.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=FLIP",
+    "link_oficial": "https://twitter.com/FlipSid3Tactics",
+    "tags": ["CSGO", "Internacional"]
+  },
+  {
+    "nome": "Fluxo",
+    "descricao": "Organização brasileira que se destacou rapidamente no cenário competitivo.",
+    "data_criacao": "2022",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=FLUX",
+    "link_oficial": "https://fluxo.gg",
+    "tags": ["CS2", "CSGO", "Brasil"]
+  },
+  {
+    "nome": "FlyQuest",
+    "descricao": "Organização norte-americana que expandiu para CS2 em 2024.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=FQ",
+    "link_oficial": "https://flyquest.gg",
+    "tags": ["CS2", "EUA"]
+  },
+  {
+    "nome": "Fnatic",
+    "descricao": "Uma das organizações mais vencedoras da história do CS:GO.",
+    "data_criacao": "2004",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=FNTC",
+    "link_oficial": "https://fnatic.com",
+    "tags": ["CS2", "CSGO", "Campeã de Major", "Europa"]
+  },
+  {
+    "nome": "FORZE Esports",
+    "descricao": "Equipe russa com forte presença em torneios europeus.",
+    "data_criacao": "2001",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=FORZ",
+    "link_oficial": "https://forze.gg",
+    "tags": ["CS2", "CSGO", "Rússia"]
+  },
+  {
+    "nome": "FURIA Esports",
+    "descricao": "Uma das principais equipes brasileiras do cenário mundial.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=FURIA",
+    "link_oficial": "https://furia.gg",
+    "tags": ["CS2", "CSGO", "Brasil", "Tier 1"]
+  },
+  {
+    "nome": "G2 Esports",
+    "descricao": "Organização europeia de elite, campeã de grandes torneios internacionais.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=G2",
+    "link_oficial": "https://g2esports.com",
+    "tags": ["CS2", "CSGO", "Europa", "Tier S"]
+  },
+  {
+    "nome": "Gambit Esports",
+    "descricao": "Org russa campeã do Major Krakow 2017.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=GAMB",
+    "link_oficial": "https://gambit.gg",
+    "tags": ["CSGO", "Rússia", "Campeã de Major"]
+  },
+  {
+    "nome": "GamerLegion",
+    "descricao": "Equipe que surpreendeu ao chegar à final do Major Paris 2023.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=GL",
+    "link_oficial": "https://gamerlegion.gg",
+    "tags": ["CS2", "CSGO", "Europa"]
+  },
+  {
+    "nome": "GODSENT",
+    "descricao": "Organização sueca reconhecida por revelar talentos no CS.",
+    "data_criacao": "2016",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=GOD",
+    "link_oficial": "https://godsent.gg",
+    "tags": ["CSGO", "Suécia"]
+  },
+  {
+    "nome": "Grayhound Gaming",
+    "descricao": "Top equipe da Oceania com presença recorrente em Majors.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=GRAY",
+    "link_oficial": "https://grayhound.gg",
+    "tags": ["CS2", "CSGO", "Oceania"]
+  },
+  {
+    "nome": "HellRaisers",
+    "descricao": "Organização famosa do leste europeu com participações históricas em Majors.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=HLR",
+    "link_oficial": "https://hellraisers.gg",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "Heroic",
+    "descricao": "Org dinamarquesa de elite, forte no CS:GO e CS2.",
+    "data_criacao": "2016",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=HERO",
+    "link_oficial": "https://heroic.gg",
+    "tags": ["CS2", "CSGO", "Dinamarca", "Tier 1"]
+  },
+  {
+    "nome": "iBUYPOWER",
+    "descricao": "Time histórico dos EUA, lembrado tanto pelo talento quanto por escândalos.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=IBP",
+    "link_oficial": "https://ibuypower.com",
+    "tags": ["CSGO", "EUA"]
+  },
+  {
+    "nome": "Renegades",
+    "descricao": "Organização australiana que marcou presença em diversos Majors.",
+    "data_criacao": "?",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=REN",
+    "link_oficial": "https://renegadespro.com",
+    "tags": ["CSGO", "Oceania"]
+  },
+  {
+    "nome": "Rogue",
+    "descricao": "Time norte-americano com participação no FACEIT Major London 2018.",
+    "data_criacao": "2016",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=ROG",
+    "link_oficial": "https://rogue.gg",
+    "tags": ["CSGO", "NA"]
+  },
+  {
+    "nome": "SAW",
+    "descricao": "Organização portuguesa em ascensão no cenário competitivo.",
+    "data_criacao": "2020",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=SAW",
+    "link_oficial": "https://saw.gg",
+    "tags": ["CS2", "Europa"]
+  },
+  {
+    "nome": "Sharks Esports",
+    "descricao": "Equipe brasileira conhecida por revelar jovens talentos.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=SHRK",
+    "link_oficial": "https://sharksesports.club",
+    "tags": ["CSGO", "Brasil"]
+  },
+  {
+    "nome": "SK Gaming",
+    "descricao": "Organização histórica com participações desde os primeiros Majors.",
+    "data_criacao": "1997",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=SK",
+    "link_oficial": "https://skgaming.com",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "Space Soldiers",
+    "descricao": "Time turco que chamou atenção pela skill individual dos jogadores.",
+    "data_criacao": "2015",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=SPC",
+    "link_oficial": "https://spacesoldiers.gg",
+    "tags": ["CSGO", "Turquia"]
+  },
+  {
+    "nome": "Team Spirit",
+    "descricao": "Equipe que vem crescendo e conquistando títulos no CS2.",
+    "data_criacao": "2015",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=SPIR",
+    "link_oficial": "https://teamspirit.ru",
+    "tags": ["CS2", "Europa"]
+  },
+  {
+    "nome": "Splyce",
+    "descricao": "Organização norte-americana com participação no MLG Columbus 2016.",
+    "data_criacao": "2015",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=SPLC",
+    "link_oficial": "https://splyce.gg",
+    "tags": ["CSGO", "NA"]
+  },
+  {
+    "nome": "Sprout",
+    "descricao": "Equipe alemã com presença recorrente no cenário europeu.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=SPR",
+    "link_oficial": "https://sprout.gg",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "Syman Gaming",
+    "descricao": "Time do Cazaquistão que participou do Major de Berlim 2019.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=SYMA",
+    "link_oficial": "https://symangaming.com",
+    "tags": ["CSGO", "Ásia"]
+  },
+  {
+    "nome": "Team SoloMid",
+    "descricao": "Organização norte-americana tradicional, conhecida por sua presença em múltiplos esports.",
+    "data_criacao": "2011",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=TSM",
+    "link_oficial": "https://tsm.gg",
+    "tags": ["CSGO", "NA"]
+  },
+  {
+    "nome": "Titan",
+    "descricao": "Equipe europeia famosa por jogadores lendários como kennyS e ScreaM.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=TITAN",
+    "link_oficial": "https://titan.gg",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "Tyloo",
+    "descricao": "Equipe chinesa mais tradicional do cenário asiático.",
+    "data_criacao": "2007",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=TYLOO",
+    "link_oficial": "https://tyloogaming.com",
+    "tags": ["CSGO", "Ásia"]
+  },
+  {
+    "nome": "Universal Soldiers",
+    "descricao": "Equipe polonesa que participou de Majors na era inicial do CS:GO.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=US",
+    "link_oficial": "https://universalsoldiers.gg",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "Vega Squadron",
+    "descricao": "Organização russa famosa por upsets em Majors.",
+    "data_criacao": "2012",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=VEGA",
+    "link_oficial": "https://vegasquadron.com",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "VeryGames",
+    "descricao": "Equipe histórica que dominou o CS:Source e marcou o início do CS:GO.",
+    "data_criacao": "2008",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=VG",
+    "link_oficial": "https://verygames.com",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "Vexed Gaming",
+    "descricao": "Time britânico que teve presença no Major de Cluj-Napoca 2015.",
+    "data_criacao": "2015",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=VEXED",
+    "link_oficial": "https://vexed.gg",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "ViCi Gaming",
+    "descricao": "Organização chinesa com participações no cenário asiático competitivo.",
+    "data_criacao": "2012",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=VICI",
+    "link_oficial": "https://vici.com",
+    "tags": ["CSGO", "Ásia"]
+  },
+  {
+    "nome": "Virtus.Pro",
+    "descricao": "Organização lendária conhecida como a era do 'Golden Five'.",
+    "data_criacao": "2003",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=VP",
+    "link_oficial": "https://virtus.pro",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "Team Vitality",
+    "descricao": "Organização francesa que venceu o Major Paris 2023.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=VITA",
+    "link_oficial": "https://vitality.gg",
+    "tags": ["CS2", "Europa"]
+  },
+  {
+    "nome": "Vox Eminor",
+    "descricao": "Equipe australiana que participou de Majors nos primeiros anos do CS:GO.",
+    "data_criacao": "2010",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=VOX",
+    "link_oficial": "https://voxeminor.com",
+    "tags": ["CSGO", "Oceania"]
+  },
+  {
+    "nome": "Winstrike Team",
+    "descricao": "Equipe que surpreendeu com boas campanhas na região CIS.",
+    "data_criacao": "2018",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=WIN",
+    "link_oficial": "https://winstrike.com",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "Wildcard",
+    "descricao": "Organização norte-americana com crescente presença em CS2.",
+    "data_criacao": "2017",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=WCRD",
+    "link_oficial": "https://wildcard.gg",
+    "tags": ["CS2", "NA"]
+  },
+  {
+    "nome": "Team Wolf",
+    "descricao": "Equipe indiana que participou do ESL Cologne 2014.",
+    "data_criacao": "2012",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=WOLF",
+    "link_oficial": "https://teamwolf.in",
+    "tags": ["CSGO", "Ásia"]
+  },
+  {
+    "nome": "x6tence",
+    "descricao": "Time espanhol tradicional com presença em competições do CS.",
+    "data_criacao": "2004",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=X6",
+    "link_oficial": "https://x6tence.com",
+    "tags": ["CSGO", "Europa"]
+  },
+  {
+    "nome": "Xapso",
+    "descricao": "Equipe dinamarquesa que apareceu nos primeiros anos de CS:GO competitivo.",
+    "data_criacao": "2013",
+    "logo": "https://via.placeholder.com/150/1b2838/FFFFFF?text=XAPSO",
+    "link_oficial": "https://xapso.gg",
+    "tags": ["CSGO", "Europa"]
+  }
+]
